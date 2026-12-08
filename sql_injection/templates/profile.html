@@ -1,0 +1,64 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>My Profile</title>
+	<link rel="stylesheet" href="{% static 'templatemo-graph-page.css' %}">
+</head>
+<body>
+	{% include 'header.html' %}
+
+	<section class="dashboard-section" id="profile">
+		<div class="dashboard-container">
+			<h2 class="section-title">My Profile</h2>
+
+			<div class="form-wrapper" style="max-width: 680px; margin: 0 auto;">
+				<div class="contact-form">
+					<h3 style="margin-bottom: 20px; font-size: 24px;">Account Details</h3>
+
+					<div class="contact-item" style="margin-bottom: 20px;">
+						<div class="contact-icon">👤</div>
+						<div class="contact-details">
+							<h4>First Name</h4>
+							<p>{{ user.first_name }}</p>
+						</div>
+					</div>
+
+					<div class="contact-item" style="margin-bottom: 20px;">
+						<div class="contact-icon">👤</div>
+						<div class="contact-details">
+							<h4>Last Name</h4>
+							<p>{{ user.last_name }}</p>
+						</div>
+					</div>
+
+					<div class="contact-item" style="margin-bottom: 20px;">
+						<div class="contact-icon">📧</div>
+						<div class="contact-details">
+							<h4>Email</h4>
+							<p>{{ user.email }}</p>
+						</div>
+					</div>
+
+					<div class="contact-item" style="margin-bottom: 20px;">
+						<div class="contact-icon">📞</div>
+						<div class="contact-details">
+							<h4>Phone</h4>
+							<p>{{ user.phone }}</p>
+						</div>
+					</div>
+
+					<div style="display:flex; gap:12px; margin-top: 10px;">
+						<a href="/logout/" class="cta-button" style="text-align:center;">Logout</a>
+						<a href="/index" class="cta-button" style="text-align:center; background: linear-gradient(135deg, #00ffcc, #00ccff); box-shadow: 0 4px 15px rgba(0, 255, 204, 0.3);">Back to Home</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<script src="{% static 'templatemo-graph-script.js' %}"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+{% load static %}
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sql Injection</title>
+    <link rel="stylesheet" href="{% static 'templatemo-graph-page.css' %}">
+<!-- 
+
+TemplateMo 602 Graph Page
+
+https://templatemo.com/tm-602-graph-page
+
+-->
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 13h2v8H3zm4-8h2v13H7zm4-2h2v15h-2zm4 4h2v11h-2zm4-2h2v13h-2z"/>
+                    </svg>
+                </div>
+                <span class="logo-text">Sql Injection Detection </span>
+            </a>
+            <ul class="nav-links">
+                {% if request.session.admin %}
+                <li><a href="http://127.0.0.1:8000/index" class="active">Home</a></li>
+                <li><a href="http://127.0.0.1:8000/v_users" class="active">ViewUser</a></li>
+                <li><a href="http://127.0.0.1:8000/v_incidents" class="active">View Incidents</a></li>
+                <li><a href="http://127.0.0.1:8000/v_feedbacks" class="active">View Feedbacks</a></li>
+                <li><a href="http://127.0.0.1:8000/logout">Logout</a></li>
+                {% elif request.session.uid %}
+                                <li><a href="http://127.0.0.1:8000/index" class="active">Home</a></li>
+
+                <li><a href="http://127.0.0.1:8000/profile">Profile</a></li>
+                <li><a href="http://127.0.0.1:8000/feedback">Feedback</a></li>
+                                <li><a href="http://127.0.0.1:8000/logout">Logout</a></li>
+                                {% else %}
+
+                <li><a href="http://127.0.0.1:8000/index" class="active">Home</a></li>
+
+                <li><a href="http://127.0.0.1:8000/register">Register</a></li>
+                <li><a href="http://127.0.0.1:8000/login">Login</a></li>
+                {% endif %}
+            </ul>
+            <a href="https://www.google.com/search" target="_blank" rel="noopener" title="Search">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+            </a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <ul class="nav-links-mobile" id="navLinksMobile">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#dashboard">a</a></li>
+            <li><a href="#analytics">Analytics</a></li>
+            <li><a href="#reports">Reports</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>

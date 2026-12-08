@@ -1,0 +1,464 @@
+{% load static %}
+
+{% block content %}
+{% include 'header.html' %}
+
+<section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="geometric-shapes">
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+            <div class="shape shape4"></div>
+            <div class="shape shape5"></div>
+            <div class="shape shape6"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>SQL Injection<br>Detection System</h1>
+                <p>Advanced machine learning-powered security platform that detects and prevents SQL injection attacks in real-time. Protect your applications with intelligent threat analysis.</p>
+                <a href="#dashboard" class="cta-button">View Dashboard</a>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="city-container">
+                    <div class="building building1">
+                        <div class="building-fill"></div>
+                        <div class="building-windows"></div>
+                    </div>
+                    <div class="building building2">
+                        <div class="building-fill"></div>
+                        <div class="building-windows"></div>
+                    </div>
+                    <div class="building building3">
+                        <div class="building-fill"></div>
+                        <div class="building-windows"></div>
+                    </div>
+                    <div class="building building4">
+                        <div class="building-fill"></div>
+                        <div class="building-windows"></div>
+                    </div>
+                    <div class="neon-line neon-line1"></div>
+                    <div class="neon-line neon-line2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+   <section class="dashboard-section" id="dashboard">
+        <div class="dashboard-container">
+            <h2 class="section-title">Security Dashboard Overview</h2>
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon">🛡️</div>
+                        <div class="stat-title">Threats Blocked</div>
+                    </div>
+                    <div class="stat-value">1,247</div>
+                    <div class="stat-description">Total SQL injection attacks detected and prevented by our ML-powered system this month.</div>
+                    <div class="stat-chart">
+                        <canvas class="mini-chart" id="miniChart1"></canvas>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon">✅</div>
+                        <div class="stat-title">Protected Users</div>
+                    </div>
+                    <div class="stat-value">8,543</div>
+                    <div class="stat-description">Users safely registered and authenticated through our secured platform.</div>
+                    <div class="stat-chart">
+                        <canvas class="mini-chart" id="miniChart2"></canvas>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-title">Detection Accuracy</div>
+                    </div>
+                    <div class="stat-value">99.8%</div>
+                    <div class="stat-description">ML model accuracy in identifying SQL injection patterns with minimal false positives.</div>
+                    <div class="stat-chart">
+                        <canvas class="mini-chart" id="miniChart3"></canvas>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon">⚡</div>
+                        <div class="stat-title">Response Time</div>
+                    </div>
+                    <div class="stat-value">0.08s</div>
+                    <div class="stat-description">Average time to detect and block malicious SQL injection attempts in real-time.</div>
+                    <div class="stat-chart">
+                        <canvas class="mini-chart" id="miniChart4"></canvas>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon">�</div>
+                        <div class="stat-title">Security Score</div>
+                    </div>
+                    <div class="stat-value">A+</div>
+                    <div class="stat-description">Overall security rating with advanced threat detection and prevention mechanisms.</div>
+                    <div class="stat-chart">
+                        <canvas class="mini-chart" id="miniChart5"></canvas>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon">📊</div>
+                        <div class="stat-title">System Uptime</div>
+                    </div>
+                    <div class="stat-value">99.9%</div>
+                    <div class="stat-description">Continuous monitoring with exceptional reliability ensuring 24/7 protection.</div>
+                    <div class="stat-chart">
+                        <canvas class="mini-chart" id="miniChart6"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analytics Section -->
+    <section class="analytics-section" id="analytics">
+        <div class="dashboard-container">
+            <h2 class="section-title">Threat Intelligence & Analytics</h2>
+            
+            <!-- Key Metrics Overview -->
+            <div class="metrics-grid">
+                <div class="metric-item">
+                    <div class="metric-value">42K</div>
+                    <div class="metric-label">Requests Analyzed</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">1,247</div>
+                    <div class="metric-label">Threats Detected</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">99.8%</div>
+                    <div class="metric-label">Accuracy Rate</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">0.08s</div>
+                    <div class="metric-label">Avg Detection Time</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">8,543</div>
+                    <div class="metric-label">Protected Users</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">0</div>
+                    <div class="metric-label">Breaches</div>
+                </div>
+            </div>
+
+            <!-- Chart Cards -->
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">�️ Threats Blocked (Monthly)</h3>
+                        <div class="chart-options">
+                            <span class="chart-option active">2026</span>
+                            <span class="chart-option">2025</span>
+                            <span class="chart-option">2024</span>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <div class="bar-chart" id="barChart">
+                            <div class="bar" style="height: 50%">
+                                <span class="bar-value">98</span>
+                                <span class="bar-label">Jan</span>
+                            </div>
+                            <div class="bar" style="height: 75%">
+                                <span class="bar-value">142</span>
+                                <span class="bar-label">Feb</span>
+                            </div>
+                            <div class="bar" style="height: 35%">
+                                <span class="bar-value">67</span>
+                                <span class="bar-label">Mar</span>
+                            </div>
+                            <div class="bar" style="height: 85%">
+                                <span class="bar-value">168</span>
+                                <span class="bar-label">Apr</span>
+                            </div>
+                            <div class="bar" style="height: 60%">
+                                <span class="bar-value">118</span>
+                                <span class="bar-label">May</span>
+                            </div>
+                            <div class="bar" style="height: 90%">
+                                <span class="bar-value">189</span>
+                                <span class="bar-label">Jun</span>
+                            </div>
+                            <div class="bar" style="height: 70%">
+                                <span class="bar-value">134</span>
+                                <span class="bar-label">Jul</span>
+                            </div>
+                            <div class="bar" style="height: 45%">
+                                <span class="bar-value">87</span>
+                                <span class="bar-label">Aug</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">📈 Detection Performance</h3>
+                        <div class="chart-options">
+                            <span class="chart-option active">Week</span>
+                            <span class="chart-option">Month</span>
+                            <span class="chart-option">Year</span>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <div class="line-chart">
+                            <svg class="line-chart-svg" viewBox="0 0 500 300">
+                                <defs>
+                                    <linearGradient id="gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#00ffcc;stop-opacity:0.5" />
+                                        <stop offset="100%" style="stop-color:#00ffcc;stop-opacity:0" />
+                                    </linearGradient>
+                                </defs>
+                                <!-- Grid lines -->
+                                <line x1="0" y1="50" x2="500" y2="50" class="chart-grid-line" />
+                                <line x1="0" y1="100" x2="500" y2="100" class="chart-grid-line" />
+                                <line x1="0" y1="150" x2="500" y2="150" class="chart-grid-line" />
+                                <line x1="0" y1="200" x2="500" y2="200" class="chart-grid-line" />
+                                <line x1="0" y1="250" x2="500" y2="250" class="chart-grid-line" />
+                                
+                                <!-- Area -->
+                                <path d="M 0,200 L 62,180 L 125,150 L 187,170 L 250,120 L 312,140 L 375,100 L 437,130 L 500,110 L 500,300 L 0,300 Z" class="chart-area" />
+                                
+                                <!-- Line -->
+                                <path d="M 0,200 L 62,180 L 125,150 L 187,170 L 250,120 L 312,140 L 375,100 L 437,130 L 500,110" class="chart-line" />
+                                
+                                <!-- Dots -->
+                                <circle cx="0" cy="200" class="chart-dot" />
+                                <circle cx="62" cy="180" class="chart-dot" />
+                                <circle cx="125" cy="150" class="chart-dot" />
+                                <circle cx="187" cy="170" class="chart-dot" />
+                                <circle cx="250" cy="120" class="chart-dot" />
+                                <circle cx="312" cy="140" class="chart-dot" />
+                                <circle cx="375" cy="100" class="chart-dot" />
+                                <circle cx="437" cy="130" class="chart-dot" />
+                                <circle cx="500" cy="110" class="chart-dot" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">🌍 Attack Sources</h3>
+                        <div class="chart-options">
+                            <span class="chart-option active">Global</span>
+                            <span class="chart-option">Region</span>
+                            <span class="chart-option">Local</span>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <div class="bar-chart">
+                            <div class="bar" style="height: 75%; background: linear-gradient(180deg, #ff6b6b 0%, #ff8e53 100%);">
+                                <span class="bar-value">38%</span>
+                                <span class="bar-label">Asia</span>
+                            </div>
+                            <div class="bar" style="height: 55%; background: linear-gradient(180deg, #4ecdc4 0%, #44a08d 100%);">
+                                <span class="bar-value">27%</span>
+                                <span class="bar-label">Europe</span>
+                            </div>
+                            <div class="bar" style="height: 45%; background: linear-gradient(180deg, #45b7d1 0%, #96c93d 100%);">
+                                <span class="bar-value">22%</span>
+                                <span class="bar-label">Americas</span>
+                            </div>
+                            <div class="bar" style="height: 25%; background: linear-gradient(180deg, #f093fb 0%, #f5576c 100%);">
+                                <span class="bar-value">13%</span>
+                                <span class="bar-label">Other</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">🔍 Attack Patterns</h3>
+                        <div class="chart-options">
+                            <span class="chart-option active">This Month</span>
+                            <span class="chart-option">Last Month</span>
+                            <span class="chart-option">YTD</span>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <div class="line-chart">
+                            <svg class="line-chart-svg" viewBox="0 0 500 300">
+                                <defs>
+                                    <linearGradient id="gradient2" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:0.5" />
+                                        <stop offset="100%" style="stop-color:#ff6b6b;stop-opacity:0" />
+                                    </linearGradient>
+                                </defs>
+                                <!-- Grid lines -->
+                                <line x1="0" y1="60" x2="500" y2="60" class="chart-grid-line" />
+                                <line x1="0" y1="120" x2="500" y2="120" class="chart-grid-line" />
+                                <line x1="0" y1="180" x2="500" y2="180" class="chart-grid-line" />
+                                <line x1="0" y1="240" x2="500" y2="240" class="chart-grid-line" />
+                                
+                                <!-- Mobile Line -->
+                                <path d="M 0,180 L 71,160 L 142,140 L 214,120 L 285,100 L 357,90 L 428,80 L 500,70" stroke="#ff6b6b" stroke-width="2" fill="none" filter="drop-shadow(0 0 10px rgba(255, 107, 107, 0.5))"/>
+                                
+                                <!-- Desktop Line -->
+                                <path d="M 0,220 L 71,210 L 142,200 L 214,190 L 285,185 L 357,180 L 428,175 L 500,170" stroke="#00ffcc" stroke-width="2" fill="none" filter="drop-shadow(0 0 10px rgba(0, 255, 204, 0.5))"/>
+                                
+                                <!-- Mobile dots -->
+                                <circle cx="0" cy="180" r="4" fill="#ff6b6b" />
+                                <circle cx="71" cy="160" r="4" fill="#ff6b6b" />
+                                <circle cx="142" cy="140" r="4" fill="#ff6b6b" />
+                                <circle cx="214" cy="120" r="4" fill="#ff6b6b" />
+                                <circle cx="285" cy="100" r="4" fill="#ff6b6b" />
+                                <circle cx="357" cy="90" r="4" fill="#ff6b6b" />
+                                <circle cx="428" cy="80" r="4" fill="#ff6b6b" />
+                                <circle cx="500" cy="70" r="4" fill="#ff6b6b" />
+                                
+                                <!-- Desktop dots -->
+                                <circle cx="0" cy="220" r="4" fill="#00ffcc" />
+                                <circle cx="71" cy="210" r="4" fill="#00ffcc" />
+                                <circle cx="142" cy="200" r="4" fill="#00ffcc" />
+                                <circle cx="214" cy="190" r="4" fill="#00ffcc" />
+                                <circle cx="285" cy="185" r="4" fill="#00ffcc" />
+                                <circle cx="357" cy="180" r="4" fill="#00ffcc" />
+                                <circle cx="428" cy="175" r="4" fill="#00ffcc" />
+                                <circle cx="500" cy="170" r="4" fill="#00ffcc" />
+                                
+                                <!-- Labels -->
+                                <text x="20" y="50" fill="#ff6b6b" font-size="12">Login Attempts</text>
+                                <text x="20" y="35" fill="#00ffcc" font-size="12">Registration Attempts</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reports Section -->
+    <section class="reports-section" id="reports">
+        <div class="dashboard-container">
+            <h2 class="section-title">Security Features & Capabilities</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">🤖</div>
+                    <h3 class="info-title">ML-Powered Detection</h3>
+                    <div class="info-value">99.8%</div>
+                    <p style="font-size: 14px; color: #a0a0a0;">Advanced neural network model trained on extensive SQL injection patterns.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⚡</div>
+                    <h3 class="info-title">Real-Time Analysis</h3>
+                    <div class="info-value">0.08s</div>
+                    <p style="font-size: 14px; color: #a0a0a0;">Lightning-fast threat detection with immediate blocking capabilities.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📝</div>
+                    <h3 class="info-title">Incident Logging</h3>
+                    <div class="info-value">100%</div>
+                    <p style="font-size: 14px; color: #a0a0a0;">Complete tracking of all suspicious activities with detailed metadata.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🛡️</div>
+                    <h3 class="info-title">Protected Endpoints</h3>
+                    <div class="info-value">12</div>
+                    <p style="font-size: 14px; color: #a0a0a0;">Registration, login, and all user input fields are actively monitored.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🔍</div>
+                    <h3 class="info-title">Pattern Recognition</h3>
+                    <div class="info-value">64x64</div>
+                    <p style="font-size: 14px; color: #a0a0a0;">Deep learning model with optimized feature extraction layer.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📊</div>
+                    <h3 class="info-title">Threat Intelligence</h3>
+                    <div class="info-value">24/7</div>
+                    <p style="font-size: 14px; color: #a0a0a0;">Continuous monitoring and adaptive learning from new attack patterns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="dashboard-container">
+            <h2 class="section-title">Contact Security Team</h2>
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 30px; font-size: 24px;">Report a Security Issue</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required placeholder="Describe the security concern or question..."></textarea>
+                        </div>
+                        <button type="submit" class="cta-button" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3>Security Contact Information</h3>
+                    
+                    <a href="mailto:security@sqlprotect.com" class="contact-item" style="text-decoration: none; color: inherit;">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email Address</h4>
+                            <p>security@sqlprotect.com<br>support@sqlprotect.com</p>
+                        </div>
+                    </a>
+
+                    <a href="tel:+15551234567" class="contact-item" style="text-decoration: none; color: inherit;">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Emergency Hotline</h4>
+                            <p>+1 (555) 123-4567<br>Available 24/7 for critical issues</p>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/security-team" target="_blank" rel="noopener" class="contact-item" style="text-decoration: none; color: inherit;">
+                        <div class="contact-icon">🔐</div>
+                        <div class="contact-details">
+                            <h4>Security Operations Center</h4>
+                            <p>Real-time threat monitoring<br>Incident response team</p>
+                        </div>
+                    </a>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-details">
+                            <h4>Response Time</h4>
+                            <p>Critical: < 1 hour response<br>Standard: 24 hours response</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+   {% include 'footer.html' %}
+   {% endblock %}

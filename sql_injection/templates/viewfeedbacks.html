@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Feedbacks</title>
+    <link rel="stylesheet" href="{% static 'templatemo-graph-page.css' %}">
+</head>
+<body>
+    {% include 'header.html' %}
+
+    <section class="dashboard-section" id="feedbacks">
+        <div class="dashboard-container">
+            <h2 class="section-title">User Feedbacks</h2>
+
+            {% if feedbacks %}
+            <div class="info-grid">
+                {% for fb in feedbacks %}
+                <div class="info-card">
+                    <div class="info-icon">💬</div>
+                    <h3 class="info-title">{{ fb.user.first_name }} {{ fb.user.last_name }}</h3>
+                    <div style="margin: 6px 0; font-size: 20px; color: #f5c518;">
+                        {% for i in "12345" %}
+                            {% if forloop.counter <= fb.rating %}⭐{% else %}☆{% endif %}
+                        {% endfor %}
+                    </div>
+                    <p style="font-size: 14px; color: #ccc; margin: 10px 0;">{{ fb.message }}</p>
+                    <p style="font-size: 12px; color: #a0a0a0;">Email: {{ fb.user.email }}</p>
+                    <p style="font-size: 12px; color: #a0a0a0;">Submitted: {{ fb.submitted_at|date:"Y-m-d H:i" }}</p>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="contact-item" style="max-width: 600px; margin: 30px auto;">
+                <div class="contact-icon">📭</div>
+                <div class="contact-details">
+                    <h4>No Feedbacks Yet</h4>
+                    <p>No users have submitted feedback.</p>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </section>
+
+    <script src="{% static 'templatemo-graph-script.js' %}"></script>
+</body>
+</html>

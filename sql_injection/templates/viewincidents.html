@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View SQL Injection Incidents</title>
+    <link rel="stylesheet" href="{% static 'templatemo-graph-page.css' %}">
+</head>
+<body>
+    {% include 'header.html' %}
+
+    <section class="dashboard-section" id="incidents">
+        <div class="dashboard-container">
+            <h2 class="section-title">SQL Injection Incidents</h2>
+
+            {% if incidents %}
+            <div class="info-grid">
+                {% for incident in incidents %}
+                <div class="info-card">
+                    <div class="info-icon">🚨</div>
+                    <h3 class="info-title">Incident #{{ incident.id }}</h3>
+                    <div class="info-value">Email: {{ incident.email_attempted }}</div>
+                    <p style="font-size: 14px; color: #a0a0a0;">Password: {{ incident.password_attempted }}</p>
+                    <p style="font-size: 14px; color: #a0a0a0;">IP: {{ incident.ip_address }}</p>
+                    <p style="font-size: 14px; color: #a0a0a0;">Time: {{ incident.detected_at }}</p>
+                    <p style="font-size: 14px; color: #a0a0a0;">User Agent: {{ incident.user_agent|truncatechars:50 }}</p>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="contact-item" style="max-width: 600px; margin: 30px auto;">
+                <div class="contact-icon">✅</div>
+                <div class="contact-details">
+                    <h4>No Incidents Found</h4>
+                    <p>No SQL injection attempts have been detected.</p>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </section>
+
+    <script src="{% static 'templatemo-graph-script.js' %}"></script>
+</body>
+</html>

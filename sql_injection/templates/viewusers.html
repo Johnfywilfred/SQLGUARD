@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Users</title>
+    <link rel="stylesheet" href="{% static 'templatemo-graph-page.css' %}">
+</head>
+<body>
+    {% include 'header.html' %}
+
+    <section class="dashboard-section" id="users">
+        <div class="dashboard-container">
+            <h2 class="section-title">Registered Users</h2>
+
+            {% if result %}
+            <div class="info-grid">
+                {% for u in result %}
+                <div class="info-card">
+                    <div class="info-icon">👤</div>
+                    <h3 class="info-title">{{ u.first_name }} {{ u.last_name }}</h3>
+                    <div class="info-value">{{ u.email }}</div>
+                    <p style="font-size: 14px; color: #a0a0a0;">Phone: {{ u.phone }}</p>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="contact-item" style="max-width: 600px; margin: 30px auto;">
+                <div class="contact-icon">ℹ️</div>
+                <div class="contact-details">
+                    <h4>No Users Found</h4>
+                    <p>There are no registered users yet.</p>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </section>
+
+    <script src="{% static 'templatemo-graph-script.js' %}"></script>
+</body>
+</html>
